@@ -793,6 +793,42 @@
             font-weight: 700;
         }
 
+        /* Moto & Farewell Banner Section */
+        .moto-banner {
+            position: relative;
+            background: linear-gradient(rgba(7, 20, 12, 0.7), rgba(7, 20, 12, 0.85)), url('https://images.unsplash.com/photo-1511497584788-87676119254c?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            border: 1px solid rgba(82, 183, 136, 0.3);
+            border-radius: 12px;
+            padding: 60px 40px;
+            text-align: center;
+            max-width: 900px;
+            margin: 60px auto 0 auto;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+        }
+
+        .moto-banner h3 {
+            font-size: 28px;
+            color: var(--gold-accent);
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+
+        .moto-banner p {
+            font-size: 16px;
+            color: var(--text-light);
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .moto-banner .management-sign {
+            font-family: 'Cinzel', serif;
+            font-size: 18px;
+            color: var(--moss-green);
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-top: 20px;
+        }
+
         /* Amenities Grid */
         .amenities-grid {
             display: grid;
@@ -935,11 +971,11 @@
             <li><a href="#rooms-showcase" onclick="toggleMenu()"><i class="fa-solid fa-bed"></i> Rooms & Bathrooms</a></li>
             <li><a href="#scenic-gallery" onclick="toggleMenu()"><i class="fa-solid fa-mountain-sun"></i> Scenery & Views</a></li>
             <li><a href="#pool" onclick="toggleMenu()"><i class="fa-solid fa-water-ladder"></i> Jungle Pool</a></li>
+            <li><a href="#amenities" onclick="toggleMenu()"><i class="fa-solid fa-house-chimney"></i> Amenities</a></li>
             <li><a href="#prices" onclick="toggleMenu()"><i class="fa-solid fa-indian-rupee-sign"></i> Prices & Tariffs</a></li>
             <li><a href="#location" onclick="toggleMenu()"><i class="fa-solid fa-map"></i> West Bengal Map</a></li>
             <li><a href="#terms" onclick="toggleMenu()"><i class="fa-solid fa-triangle-exclamation"></i> Jungle Safety Rules</a></li>
             <li><a href="#homestay-terms" onclick="toggleMenu()"><i class="fa-solid fa-file-contract"></i> Terms & Conditions</a></li>
-            <li><a href="#amenities" onclick="toggleMenu()"><i class="fa-solid fa-house-chimney"></i> Amenities</a></li>
             <li><a href="#contact" onclick="toggleMenu()"><i class="fa-solid fa-headset"></i> Contact & Booking</a></li>
         </ul>
     </div>
@@ -959,10 +995,9 @@
                 <li><a href="#rooms-showcase">Rooms</a></li>
                 <li><a href="#scenic-gallery">Scenery</a></li>
                 <li><a href="#pool">Pool</a></li>
+                <li><a href="#amenities">Amenities</a></li>
                 <li><a href="#prices">Prices</a></li>
                 <li><a href="#location">Map</a></li>
-                <li><a href="#terms">Safety Rules</a></li>
-                <li><a href="#homestay-terms">Terms</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
@@ -1194,6 +1229,30 @@
         </div>
     </section>
 
+    <!-- Rooms & Amenities Grid (Moved directly below Pool) -->
+    <section id="amenities">
+        <h2 class="section-title">Green Sanctuary <span>Amenities</span></h2>
+        <p class="section-subtitle">Comfortable shelter built seamlessly into the wilderness</p>
+        
+        <div class="amenities-grid">
+            <div class="amenity-card">
+                <i class="fa-solid fa-house-chimney-window"></i>
+                <h3>3 Forest-View Bedrooms</h3>
+                <p>Three cozy, heavily-insulated bedrooms with private attached bathrooms, providing a warm and secure sanctuary against the dark, mysterious jungle outside.</p>
+            </div>
+            <div class="amenity-card">
+                <i class="fa-solid fa-utensils"></i>
+                <h3>In-House Restaurant</h3>
+                <p>Fresh, piping-hot meals prepared daily with varied menu options, allowing you to enjoy comforting food while the forest winds howl through the trees.</p>
+            </div>
+            <div class="amenity-card">
+                <i class="fa-solid fa-moon"></i>
+                <h3>Mysterious Nightlife</h3>
+                <p>Experience an authentic, spine-tingling jungle night where absolute darkness, thick canopies, and wild animal movements create an unforgettable thrill.</p>
+            </div>
+        </div>
+    </section>
+
     <!-- Prices Section -->
     <section id="prices">
         <h2 class="section-title">Tariffs & <span>Pricing</span></h2>
@@ -1409,30 +1468,6 @@
         </div>
     </section>
 
-    <!-- Rooms & Amenities Grid -->
-    <section id="amenities">
-        <h2 class="section-title">Green Sanctuary <span>Amenities</span></h2>
-        <p class="section-subtitle">Comfortable shelter built seamlessly into the wilderness</p>
-        
-        <div class="amenities-grid">
-            <div class="amenity-card">
-                <i class="fa-solid fa-house-chimney-window"></i>
-                <h3>3 Forest-View Bedrooms</h3>
-                <p>Three cozy, heavily-insulated bedrooms with private attached bathrooms, providing a warm and secure sanctuary against the dark, mysterious jungle outside.</p>
-            </div>
-            <div class="amenity-card">
-                <i class="fa-solid fa-utensils"></i>
-                <h3>In-House Restaurant</h3>
-                <p>Fresh, piping-hot meals prepared daily with varied menu options, allowing you to enjoy comforting food while the forest winds howl through the trees.</p>
-            </div>
-            <div class="amenity-card">
-                <i class="fa-solid fa-moon"></i>
-                <h3>Mysterious Nightlife</h3>
-                <p>Experience an authentic, spine-tingling jungle night where absolute darkness, thick canopies, and wild animal movements create an unforgettable thrill.</p>
-            </div>
-        </div>
-    </section>
-
     <!-- Contact / Booking Section -->
     <section id="contact">
         <h2 class="section-title">Book Your <span>Green Escape</span></h2>
@@ -1450,6 +1485,16 @@
         </div>
     </section>
 
+    <!-- Motto / Farewell Banner Section -->
+    <section style="padding: 0 20px 60px 20px;">
+        <div class="moto-banner">
+            <i class="fa-solid fa-leaf" style="font-size: 38px; color: var(--moss-green); margin-bottom: 15px;"></i>
+            <h3>“Stay close to nature, Respect Wildlife, and leave only Footprints behind”</h3>
+            <p>Thank you for choosing us as your host.</p>
+            <div class="management-sign">— Brishtibari Management</div>
+        </div>
+    </section>
+
     <!-- Footer -->
     <footer>
         <div class="footer-content">
@@ -1463,6 +1508,7 @@
                 <a href="#rooms-showcase">Rooms & Bathrooms</a>
                 <a href="#scenic-gallery">Scenery & Views</a>
                 <a href="#pool">Emerald Pool</a>
+                <a href="#amenities">Amenities</a>
                 <a href="#prices">Prices & Packages</a>
                 <a href="#location">West Bengal Map</a>
                 <a href="#terms">Safety Rules</a>
