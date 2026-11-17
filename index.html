@@ -737,6 +737,62 @@
             font-weight: 700;
         }
 
+        /* Homestay General Terms Section */
+        .homestay-terms-container {
+            background: linear-gradient(145deg, #102619, #173822);
+            border: 2px solid var(--gold-accent);
+            border-radius: 10px;
+            padding: 45px 35px;
+            box-shadow: 0 10px 35px rgba(212, 175, 55, 0.15);
+            max-width: 900px;
+            margin: 40px auto 0 auto;
+        }
+
+        .homestay-terms-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+            padding-bottom: 15px;
+        }
+
+        .homestay-terms-header i {
+            font-size: 32px;
+            color: var(--gold-accent);
+        }
+
+        .homestay-terms-header h3 {
+            color: #fff;
+            font-size: 22px;
+        }
+
+        .homestay-terms-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .homestay-terms-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            color: var(--text-muted);
+            font-size: 15px;
+        }
+
+        .homestay-terms-list li i {
+            color: var(--gold-accent);
+            font-size: 18px;
+            margin-top: 3px;
+        }
+
+        .homestay-terms-list li strong {
+            color: #fff;
+            font-weight: 700;
+        }
+
         /* Amenities Grid */
         .amenities-grid {
             display: grid;
@@ -882,6 +938,7 @@
             <li><a href="#prices" onclick="toggleMenu()"><i class="fa-solid fa-indian-rupee-sign"></i> Prices & Tariffs</a></li>
             <li><a href="#location" onclick="toggleMenu()"><i class="fa-solid fa-map"></i> West Bengal Map</a></li>
             <li><a href="#terms" onclick="toggleMenu()"><i class="fa-solid fa-triangle-exclamation"></i> Jungle Safety Rules</a></li>
+            <li><a href="#homestay-terms" onclick="toggleMenu()"><i class="fa-solid fa-file-contract"></i> Terms & Conditions</a></li>
             <li><a href="#amenities" onclick="toggleMenu()"><i class="fa-solid fa-house-chimney"></i> Amenities</a></li>
             <li><a href="#contact" onclick="toggleMenu()"><i class="fa-solid fa-headset"></i> Contact & Booking</a></li>
         </ul>
@@ -905,6 +962,7 @@
                 <li><a href="#prices">Prices</a></li>
                 <li><a href="#location">Map</a></li>
                 <li><a href="#terms">Safety Rules</a></li>
+                <li><a href="#homestay-terms">Terms</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
@@ -1297,6 +1355,60 @@
         </div>
     </section>
 
+    <!-- Official Homestay Terms & Conditions Section -->
+    <section id="homestay-terms">
+        <h2 class="section-title">Homestay <span>Terms & Conditions</span></h2>
+        <p class="section-subtitle">Important booking, timing, pool, and property guidelines for all esteemed guests</p>
+
+        <div class="homestay-terms-container">
+            <div class="homestay-terms-header">
+                <i class="fa-solid fa-file-contract"></i>
+                <div>
+                    <h3>GENERAL BOOKING & PROPERTY POLICIES</h3>
+                    <p style="color: var(--text-muted); font-size: 13px;">Please read and review all operational guidelines prior to your arrival.</p>
+                </div>
+            </div>
+            <ul class="homestay-terms-list">
+                <li>
+                    <i class="fa-solid fa-clock"></i>
+                    <div><strong>CHECK-IN & CHECK-OUT TIMINGS:</strong> Check-in is strictly <strong>12:00 PM onwards</strong>. Check-out time is strictly by <strong>11:00 AM</strong> to allow housekeeping preparation for incoming guests.</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-id-card"></i>
+                    <div><strong>VALID ID PROOF REQUIRED:</strong> Government-issued photo identification (Aadhaar Card, Voter ID, Passport, or Driving License) must be presented by all adult guests during check-in.</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-indian-rupee-sign"></i>
+                    <div><strong>ADVANCE PAYMENT FOR BOOKING:</strong> Room and package reservations are confirmed only upon receipt of the mandatory advance payment. Balance amounts are payable upon arrival.</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-utensils"></i>
+                    <div><strong>STRICT MEAL TIMINGS:</strong> Breakfast, lunch, evening snacks, and dinner are served according to fixed resort dining schedules. Guests are requested to follow meal timings strictly.</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-person-swimming"></i>
+                    <div><strong>SWIMMING AT OWN RISK:</strong> Swimming pool usage is entirely at the guest's own risk. Lifeguards are not deployed on site; children must be accompanied by adults at all times.</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-stopwatch"></i>
+                    <div><strong>POOL OPERATING HOURS:</strong> The swimming pool is accessible daily from <strong>7:00 AM to 8:00 PM</strong> only. Night swimming outside designated hours is prohibited.</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-bowl-food"></i>
+                    <div><strong>NO FOOD OR DRINKS IN THE POOL:</strong> Consumption of food, snacks, or beverages inside or directly on the edge of the swimming water is strictly prohibited to maintain hygiene.</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-wine-glass-empty"></i>
+                    <div><strong>NO GLASS ITEMS NEAR POOL AREA:</strong> Glass bottles, tumblers, or ceramic dinnerware are strictly not allowed around the pool deck to prevent injuries from accidental breakage.</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-broom"></i>
+                    <div><strong>PROPERTY CARE & DAMAGES:</strong> Guests will be held financially liable for any intentional damage, stains, or breakage caused to homestay fixtures, bedding, or furniture.</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
     <!-- Rooms & Amenities Grid -->
     <section id="amenities">
         <h2 class="section-title">Green Sanctuary <span>Amenities</span></h2>
@@ -1354,6 +1466,7 @@
                 <a href="#prices">Prices & Packages</a>
                 <a href="#location">West Bengal Map</a>
                 <a href="#terms">Safety Rules</a>
+                <a href="#homestay-terms">Terms & Conditions</a>
                 <a href="#contact">Reservations</a>
             </div>
             <div class="footer-col">
