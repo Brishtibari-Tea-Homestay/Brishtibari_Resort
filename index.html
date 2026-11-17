@@ -20,6 +20,7 @@
             --text-light: #f1faee;
             --text-muted: #c1d3c4;
             --card-bg: #102619;
+            --alert-red: #e63946;
         }
 
         * {
@@ -136,7 +137,7 @@
             padding: 30px 20px;
             display: flex;
             flex-direction: column;
-            overflow-y: auto; /* Makes the slide-out menu fully scrollable */
+            overflow-y: auto;
         }
 
         .side-menu.active {
@@ -680,6 +681,62 @@
             transform: translateY(-2px);
         }
 
+        /* Terms & Conditions / Strict Jungle Safety Rules */
+        .terms-container {
+            background: linear-gradient(145deg, #122919, #08170e);
+            border: 2px solid var(--alert-red);
+            border-radius: 10px;
+            padding: 45px 35px;
+            box-shadow: 0 10px 35px rgba(230, 57, 70, 0.2);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .terms-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+            border-bottom: 1px solid rgba(230, 57, 70, 0.4);
+            padding-bottom: 15px;
+        }
+
+        .terms-header i {
+            font-size: 32px;
+            color: var(--alert-red);
+        }
+
+        .terms-header h3 {
+            color: #fff;
+            font-size: 22px;
+        }
+
+        .terms-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .terms-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            color: var(--text-muted);
+            font-size: 15px;
+        }
+
+        .terms-list li i {
+            color: var(--alert-red);
+            font-size: 18px;
+            margin-top: 3px;
+        }
+
+        .terms-list li strong {
+            color: #fff;
+            font-weight: 700;
+        }
+
         /* Amenities Grid */
         .amenities-grid {
             display: grid;
@@ -824,6 +881,7 @@
             <li><a href="#pool" onclick="toggleMenu()"><i class="fa-solid fa-water-ladder"></i> Jungle Pool</a></li>
             <li><a href="#prices" onclick="toggleMenu()"><i class="fa-solid fa-indian-rupee-sign"></i> Prices & Tariffs</a></li>
             <li><a href="#location" onclick="toggleMenu()"><i class="fa-solid fa-map"></i> West Bengal Map</a></li>
+            <li><a href="#terms" onclick="toggleMenu()"><i class="fa-solid fa-triangle-exclamation"></i> Jungle Safety Rules</a></li>
             <li><a href="#amenities" onclick="toggleMenu()"><i class="fa-solid fa-house-chimney"></i> Amenities</a></li>
             <li><a href="#contact" onclick="toggleMenu()"><i class="fa-solid fa-headset"></i> Contact & Booking</a></li>
         </ul>
@@ -846,6 +904,7 @@
                 <li><a href="#pool">Pool</a></li>
                 <li><a href="#prices">Prices</a></li>
                 <li><a href="#location">Map</a></li>
+                <li><a href="#terms">Safety Rules</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
@@ -1200,6 +1259,48 @@
         </div>
     </section>
 
+    <!-- Strict Terms & Conditions / Jungle Safety Guidelines Section -->
+    <section id="terms">
+        <h2 class="section-title">Strict Jungle <span>Safety Rules</span></h2>
+        <p class="section-subtitle">Mandatory guidelines to follow for a safe stay within active wildlife territories</p>
+
+        <div class="terms-container">
+            <div class="terms-header">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <div>
+                    <h3>MANDATORY WILDERNESS COMPLIANCE & TERMS</h3>
+                    <p style="color: var(--text-muted); font-size: 13px;">Failure to adhere to these strict regulations may result in immediate termination of stay without refund.</p>
+                </div>
+            </div>
+            <ul class="terms-list">
+                <li>
+                    <i class="fa-solid fa-skull-crossbones"></i>
+                    <div><strong>NO SOLO NIGHT WANDERING:</strong> Guests are strictly prohibited from stepping outside rooms or walking unaccompanied through the property and perimeter after sunset (6:00 PM onwards) due to active wild elephant movement.</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-ban"></i>
+                    <div><strong>ABSOLUTE LITTERING PROHIBITION:</strong> Plastic bags, wrappers, leftover food, and alcohol bottles must never be thrown around the premises. Food scents attract wild animals directly into guest areas.</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-volume-xmark"></i>
+                    <div><strong>NO LOUD MUSIC OR NOISE:</strong> Playing loud music, shouting, or creating artificial disturbances is strictly banned. Sound travels far in the forest canopy and agitates local wildlife.</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-camera-retro"></i>
+                    <div><strong>NO FLASH PHOTOGRAPHY OF WILDLIFE:</strong> If wild elephants or other animals are sighted near the fence or perimeter, using camera flashes or mobile lights to record/photograph them is a severe safety hazard.</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-fire-extinguisher"></i>
+                    <div><strong>STRICT FIRE & SMOKING RESTRICTIONS:</strong> Open campfires outside designated resort pits and smoking inside rooms or near dry foliage are strictly outlawed to prevent forest fire hazards.</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <div><strong>RESORT MANAGEMENT AUTHORITY:</strong> Management reserves the right to restrict access to certain trails or lock outdoor gates immediately if a wildlife warning is issued by forest authorities.</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
     <!-- Rooms & Amenities Grid -->
     <section id="amenities">
         <h2 class="section-title">Green Sanctuary <span>Amenities</span></h2>
@@ -1256,6 +1357,7 @@
                 <a href="#pool">Emerald Pool</a>
                 <a href="#prices">Prices & Packages</a>
                 <a href="#location">West Bengal Map</a>
+                <a href="#terms">Safety Rules</a>
                 <a href="#contact">Reservations</a>
             </div>
             <div class="footer-col">
