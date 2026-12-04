@@ -21,6 +21,7 @@
             --text-muted: #c1d3c4;
             --card-bg: #102619;
             --alert-red: #e63946;
+            --whatsapp-green: #25D366;
         }
 
         * {
@@ -274,6 +275,17 @@
             color: var(--forest-deep);
             transform: translateY(-2px);
             box-shadow: 0 0 20px rgba(82, 183, 136, 0.4);
+        }
+
+        .btn-whatsapp {
+            background: #128C7E;
+            border-color: var(--whatsapp-green);
+        }
+
+        .btn-whatsapp:hover {
+            background: var(--whatsapp-green);
+            color: var(--forest-deep);
+            box-shadow: 0 0 20px rgba(37, 211, 102, 0.4);
         }
 
         /* Section Styling */
@@ -966,6 +978,13 @@
         }
 
         /* Contact & Footer */
+        .contact-actions {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
         footer {
             background: #040a07;
             border-top: 1px solid rgba(82, 183, 136, 0.15);
@@ -1099,7 +1118,7 @@
                 <p>When rain falls through the thick overhead canopy, the forest comes alive with the earthy scent of wet moss and rustling leaves. By night, the dense foliage creates an eerily quiet, mysterious ambiance, far removed from the noise of civilization.</p>
             </div>
             <div class="about-img">
-                <img src="WhatsApp Image 2026-12-05 at 1.53.59 AM.jpg" alt="Living inside the jungle surrounded by green tea gardens and trees" loading="lazy">[cite: 5]
+                <img src="WhatsApp Image 2026-12-05 at 1.53.59 AM.jpg" alt="Living inside the jungle surrounded by green tea gardens and trees" loading="lazy">
             </div>
         </div>
     </section>
@@ -1117,7 +1136,7 @@
                 <div class="slider-track" id="sliderTrack">
                     <!-- Slide 1 -->
                     <div class="slide">
-                        <img src="WhatsApp Image 2026-12-05 at 1.53.56 AM (1).jpg" alt="Rooms Gallery - Double Bed and Wooden Flooring" loading="lazy">[cite: 3]
+                        <img src="WhatsApp Image 2026-12-05 at 1.53.56 AM (1).jpg" alt="Rooms Gallery - Double Bed and Wooden Flooring" loading="lazy">
                         <div class="slide-caption">
                             Comfortable Forest Bedroom Suite
                             <span>Cozy double bed with crisp white linen, tufted headboard, and warm wooden flooring</span>
@@ -1125,7 +1144,7 @@
                     </div>
                     <!-- Slide 2 -->
                     <div class="slide">
-                        <img src="WhatsApp Image 2026-12-05 at 1.53.56 AM.jpg" alt="Rooms Gallery - Room Interior with Window View" loading="lazy">[cite: 4]
+                        <img src="WhatsApp Image 2026-12-05 at 1.53.56 AM.jpg" alt="Rooms Gallery - Room Interior with Window View" loading="lazy">
                         <div class="slide-caption">
                             Room Interior & Greenery View
                             <span>Spacious wooden-floored room with natural daylight filtering through teal curtains</span>
@@ -1159,7 +1178,7 @@
                 <div class="slider-track" id="scenicTrack">
                     <!-- Scenic Slide 1 -->
                     <div class="slide">
-                        <img src="WhatsApp Image 2026-12-05 at 2.49.02 AM (1).jpg" alt="Scenic Beauty - Tea Garden and Resort Under Blue Sky" loading="lazy">[cite: 6]
+                        <img src="WhatsApp Image 2026-12-05 at 2.49.02 AM (1).jpg" alt="Scenic Beauty - Tea Garden and Resort Under Blue Sky" loading="lazy">
                         <div class="slide-caption">
                             Tea Garden & Resort Horizon
                             <span>Vibrant green tea bushes and leafy trees framing the sanctuary beneath bright skies</span>
@@ -1167,7 +1186,7 @@
                     </div>
                     <!-- Scenic Slide 2 -->
                     <div class="slide">
-                        <img src="WhatsApp Image 2026-12-05 at 2.49.02 AM.jpg" alt="Scenic Beauty - Poolside View Over Tea Gardens and Forest" loading="lazy">[cite: 7]
+                        <img src="WhatsApp Image 2026-12-05 at 2.49.02 AM.jpg" alt="Scenic Beauty - Poolside View Over Tea Gardens and Forest" loading="lazy">
                         <div class="slide-caption">
                             Poolside Overlooking Tea & Forest
                             <span>Calm pool edge and potted greenery opening out to rows of tea and dense woods</span>
@@ -1175,7 +1194,7 @@
                     </div>
                     <!-- Scenic Slide 3 -->
                     <div class="slide">
-                        <img src="WhatsApp Image 2026-12-05 at 2.49.01 AM (1).jpg" alt="Scenic Beauty - Towering Tree and Tea Plantation" loading="lazy">[cite: 8]
+                        <img src="WhatsApp Image 2026-12-05 at 2.49.01 AM (1).jpg" alt="Scenic Beauty - Towering Tree and Tea Plantation" loading="lazy">
                         <div class="slide-caption">
                             Towering Tree & Green Canopy
                             <span>Tall forest trees rising above lush tea gardens under wispy white clouds</span>
@@ -1183,7 +1202,7 @@
                     </div>
                     <!-- Scenic Slide 4 -->
                     <div class="slide">
-                        <img src="WhatsApp Image 2026-12-05 at 2.49.01 AM.jpg" alt="Scenic Beauty - Sunlit Tea Bushes and Garden Path" loading="lazy">[cite: 9]
+                        <img src="WhatsApp Image 2026-12-05 at 2.49.01 AM.jpg" alt="Scenic Beauty - Sunlit Tea Bushes and Garden Path" loading="lazy">
                         <div class="slide-caption">
                             Sunlit Tea Bushes & Pathway
                             <span>Crisp morning light across rolling tea leaves beside a patterned garden walkway</span>
@@ -1218,8 +1237,8 @@
             
             <!-- Two Selected Pool Images Gallery -->
             <div class="pool-gallery">
-                <img src="WhatsApp Image 2026-11-27 at 12.10.09 PM (1).jpg" alt="Brishtibari Resort Illuminated Pool View" loading="lazy">[cite: 1]
-                <img src="WhatsApp Image 2026-11-27 at 12.10.09 PM.jpg" alt="Brishtibari Resort Poolside Night Lighting View" loading="lazy">[cite: 2]
+                <img src="WhatsApp Image 2026-11-27 at 12.10.09 PM (1).jpg" alt="Brishtibari Resort Illuminated Pool View" loading="lazy">
+                <img src="WhatsApp Image 2026-11-27 at 12.10.09 PM.jpg" alt="Brishtibari Resort Poolside Night Lighting View" loading="lazy">
             </div>
         </div>
     </section>
@@ -1500,15 +1519,21 @@
         <h2 class="section-title">Book Your <span>Green Escape</span></h2>
         <p class="section-subtitle">Secure your overnight rooms or poolside day slots today</p>
         
-        <div style="max-width: 600px; margin: 0 auto; text-align: center; background: var(--card-bg); padding: 40px; border-radius: 6px; border: 1px solid rgba(82, 183, 136, 0.3);">
-            <p style="margin-bottom: 30px; color: var(--text-muted);">Step away from civilization. Call or email to reserve your overnight stay or poolside day pass.</p>
+        <div style="max-width: 650px; margin: 0 auto; text-align: center; background: var(--card-bg); padding: 40px; border-radius: 6px; border: 1px solid rgba(82, 183, 136, 0.3);">
+            <p style="margin-bottom: 30px; color: var(--text-muted);">Step away from civilization. Call, WhatsApp, or email to reserve your overnight stay or poolside day pass.</p>
             <div style="font-size: 18px; margin-bottom: 15px; color: #fff;">
-                <i class="fa-solid fa-phone" style="color: var(--moss-green); margin-right: 10px;"></i> <strong>Phone:</strong> +91 XXXXX XXXXX
+                <i class="fa-solid fa-phone" style="color: var(--moss-green); margin-right: 10px;"></i> <strong>Phone:</strong> +91 7001573241
+            </div>
+            <div style="font-size: 18px; margin-bottom: 15px; color: #fff;">
+                <i class="fa-brands fa-whatsapp" style="color: var(--whatsapp-green); margin-right: 10px;"></i> <strong>WhatsApp:</strong> +91 7001573241
             </div>
             <div style="font-size: 18px; margin-bottom: 30px; color: #fff;">
                 <i class="fa-solid fa-envelope" style="color: var(--moss-green); margin-right: 10px;"></i> <strong>Email:</strong> greenstay@brishtibariresort.com
             </div>
-            <a href="tel:+910000000000" class="btn"><i class="fa-solid fa-headset" style="margin-right: 8px;"></i> Call to Reserve</a>
+            <div class="contact-actions">
+                <a href="tel:+917001573241" class="btn"><i class="fa-solid fa-headset" style="margin-right: 8px;"></i> Call to Reserve</a>
+                <a href="https://wa.me/917001573241?text=Hello%20Brishtibari%20Resort!%20I%20would%20like%20to%20inquire%20about%20booking%20and%20availability." target="_blank" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp" style="margin-right: 8px;"></i> Message on WhatsApp</a>
+            </div>
         </div>
     </section>
 
@@ -1548,6 +1573,7 @@
                 <p>Wild Elephant Habitats</p>
                 <p>Bodagonj, Jalpaiguri, WB</p>
                 <p>3km from Bhramri Devi Temple</p>
+                <p>Phone / WhatsApp: +91 7001573241</p>
             </div>
         </div>
         <div class="copyright">
@@ -1613,4 +1639,3 @@
 
 </body>
 </html>
-```[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9]
